@@ -1,12 +1,12 @@
 # RILL · Release transparency
 
-**Security review open for Windows 1.2.5.** Please hold off on running or sharing the application until the review is complete. Keep antivirus protections enabled. An unverified 1.2.6 candidate is being tested locally.
+**Windows 1.2.9 is available as an optional update.** The 1.2.5 security review remains open. Avoid running 1.2.5. Keep antivirus protections enabled. If Windows blocks a file, leave it blocked and report the version and hash.
 
 This repository contains release records for the closed-source RILL desktop companion. It does not distribute software, license keys or source code.
 
 - [Security investigation and test results](SECURITY.md)
 - [Release history](CHANGELOG.md)
-- [SHA-256 of the public executable](SHA256SUMS.txt)
+- [SHA-256 of the public 1.2.9 executable](SHA256SUMS.txt)
 
 To identify a copy without opening RILL, open PowerShell in the extracted folder and run:
 
